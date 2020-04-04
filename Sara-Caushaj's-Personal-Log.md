@@ -5,7 +5,7 @@
 * Wrote the first meeting report with Klajbi Subashi.
 
 
-**## Week 2**
+## **Week 2**
 * Created the google meet and attended the meeting.
 * Talk with the client to better understand what they were missing.
 * Gave ideas for creating an efficient system that would help our client.
