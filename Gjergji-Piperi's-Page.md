@@ -1,4 +1,10 @@
 Week 1(March 24,2020) 
 * Participated in the online group meetings.
-* I gave the idea of Online Loan Application & Verification System which can be udes by banks and other loan providing companies, to make their process easy and quick.
+* I gave the idea of Online Loan Application & Verification System which can be used by banks and other loan providing companies, to make their process easy and quick.
 * I accepted the role as Repo Master when we discussed in our online meeting which I think I will do a good job.
+
+Week 2(April 3, 2020)
+* Attended the online group meeting.
+* Gave ideas that would make our system more efficient.
+* Suggested that we keep the user interface simple, create consistency and use common UI elements.
+* Wrote the meeting report for week 2 together with Sara Caushaj.
