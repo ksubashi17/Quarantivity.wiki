@@ -7,6 +7,6 @@
 
 ## **Week 2**
 * Created the google meet and attended the meeting.
-* Talk with the client to better understand what they were missing.
+* Talked with the client with Klaid Mejdiaj to better understand what they were missing.
 * Gave ideas for creating an efficient system that would help our client.
 * Wrote the second meeting report with Gjergji Piperi.
