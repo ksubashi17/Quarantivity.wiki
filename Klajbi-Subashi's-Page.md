@@ -1,3 +1,10 @@
+**Week 2(April 3, 2020)**
+
+* Directed the meeting with the group.
+* Searched and decided about the main characteristics that the app will have.(together)
+* Gave ideas and new options about what is our application going to solve to the business except inventory management.
+* Searched on the internet about how could we start the work, what programming language are we going to use and taking some ideas from similar apps about the design of the application.
+
 **Week 1(March 24,2020)**
 
 * Directed our first meeting group.
