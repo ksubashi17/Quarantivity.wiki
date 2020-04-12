@@ -11,7 +11,7 @@ Quarantivity is created in order to give a solution in the form of a software ap
 * Dealing with the sketches and graphs of our project.
 
 
- **Week 2**
+ # **Week 2**
 * Gathered the researches from previous week. 
 * Discussed the most important department to implement in our system, which are:Sale, Finance, Inventory and Management.
 * Two forms of login: Admin and Users.
@@ -19,7 +19,7 @@ Quarantivity is created in order to give a solution in the form of a software ap
 * Divided the tasks for next week.
 
 
- **Week 1**
+ # **Week 1**
 * Made our first group meeting in Google Meet.
 * Choose the group name.
 * Choose the team leader and he suggested roles for everyone.
