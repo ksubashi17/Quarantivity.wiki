@@ -1,9 +1,12 @@
-## **Week 1**
-* Participated in the online group meetings.
-* Gave the idea of Online Inventory Management and also the actual business who could profit from it.
-* Saw myself more suitable in the positions of editor and researcher so I accepted those positions, but also we agreed to make ourselves available if anyone needed help.
-* Wrote the first meeting report with Klajbi Subashi.
-
+## **Week 3**
+* Gave facts about the pros of using the PHP language for our software application.
+* Gave ideas about the framework we should use and pointed out the pros and cons. Which one should be easier for us, 
+since we are beginners. Some of my ideas were to use Codelgniter, Lavarel and also the one that our professor suggested simfony that has a lot of libraries but it is a bit more complex than the others. 
+* Look into the database we could use like ORACLE, MYSQL or SQLserver.
+* Discussed with Klaid Mejdiaj with the client about what they would see fit for the design of the software application.
+* Created meeting report folder.
+* Me and Klajbi Subashi are dealing with the sketches and graphs of our project for the visual appearance of our program.
+* Wrote the third meeting report with Klajb Subashi.
 
 ## **Week 2**
 * Created the google meet and attended the meeting.
@@ -11,11 +14,12 @@
 * Gave ideas for creating an efficient system that would help our client.
 * Wrote the second meeting report with Gjergji Piperi.
 
-## **Week 3**
-*Gave facts about the pros of using the PHP language for our software application.
-* Gave ideas about the framework we should use and pointed out the pros and cons. Which one should be easier for us, 
-since we are beginners. Some of my ideas were to use Codelgniter, Lavarel and also the one that our professor suggested simfony that has a lot of libraries but it is a bit more complex than the others. 
-* Look into the database we could use like ORACLE, MYSQL or SQLserver.
-* Discussed with Klaid Mejdiaj with the client about what they would see fit for the design of the software application.
-* Created meeting report folder.
-* Wrote the third meeting report with Klajb Subashi.
+## **Week 1**
+* Participated in the online group meetings.
+* Gave the idea of Online Inventory Management and also the actual business who could profit from it.
+* Saw myself more suitable in the positions of editor and researcher so I accepted those positions, but also we agreed to make ourselves available if anyone needed help.
+* Wrote the first meeting report with Klajbi Subashi.
+
+
+
+
