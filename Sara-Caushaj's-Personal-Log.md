@@ -11,11 +11,11 @@
 * Gave ideas for creating an efficient system that would help our client.
 * Wrote the second meeting report with Gjergji Piperi.
 
-**## Week 3**
+## **Week 3**
 *Gave facts about the pros of using the PHP language for our software application.
 * Gave ideas about the framework we should use and pointed out the pros and cons. Which one should be easier for us, 
 since we are beginners. Some of my ideas were to use Codelgniter, Lavarel and also the one that our professor suggested simfony that has a lot of libraries but it is a bit more complex than the others. 
-*Look into the database we could use like ORACLE, MYSQL or SQLserver.
-*Discussed with Klaid Mejdiaj with the client about what they would see fit for the design of the software application.
-*Created meeting report folder.
-*Wrote the third meeting report with Klajb Subashi.
+* Look into the database we could use like ORACLE, MYSQL or SQLserver.
+* Discussed with Klaid Mejdiaj with the client about what they would see fit for the design of the software application.
+* Created meeting report folder.
+* Wrote the third meeting report with Klajb Subashi.
