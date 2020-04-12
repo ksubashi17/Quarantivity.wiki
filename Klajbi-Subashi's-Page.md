@@ -1,3 +1,10 @@
+**Week 3(April 11,2020)**
+* Directed the team meeting with the group and divided their tasks for the next week.
+* As we had previously talked about the visual appearance of our program , me and Sara Caushaj are dealing with the sketches and graphs of our project.
+* Wrote the meeting report together with Sara Caushaj.
+* Last week gave the same task about everyone that was gathering information how to deal with our program, what programming language would be better, finding new programs to work on which could facilitate our work and finding appropriate frameworks to work on. This week I gathered information and made some decisions as a group.
+* Made some researches by myself for frameworks we could use and new trending apps.
+
 **Week 2(April 3, 2020)**
 
 * Directed the meeting with the group.
