@@ -1,1 +1,29 @@
-Welcome to the Quarantivity wiki!
+                       ## **Welcome to the Quarantivity wiki!**
+Quarantivity is created in order to give a solution in the form of a software application in order to solve a business problem. The name itself means being productive and creative in the situation we are in, meaning in quarantine. Here we will write the important parts of each week meetings.
+
+
+# **Week 3**
+* Completed step 4 regarding communicating with the costumer.
+* Determined all the characteristic our system will have, which are: Dashboard, Agent Monitoring, Clients, Warehouse, Daily Operations and Reports.
+* Choose PHP programming language for backed and css/html/java-script/bootstrap for the fronted part.
+* Discussed about which framework and database we can use.
+* Made researches about new trending applications that we could help us.
+* Dealing with the sketches and graphs of our project.
+
+
+# **Week 2 **
+* Gathered the researches from previous week. 
+* Discussed the most important department to implement in our system, which are:Sale, Finance, Inventory and Management.
+* Two forms of login: Admin and Users.
+* Finished setting up the GitHub accounts.
+* Divided the tasks for next week.
+
+
+# ** Week 1**
+* Made our first group meeting in Google Meet.
+* Choose the group name.
+* Choose the team leader and he suggested roles for everyone.
+* Choose online communication method and time that would fit us all.
+* Everyone suggested ideas about the project.
+* Idea chosen was Online Distribution System. 
+
