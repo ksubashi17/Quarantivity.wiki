@@ -1,0 +1,16 @@
+Week 3
+* Attended the online meeting with the group.
+* Based on the researches i had done, i gave my opinions why we should use the PHP language. Since we  are more used with it and its libraries, it would be easier for us to us this programming language.
+*  I wrote the first part of the specific requirements.
+
+Week 2 
+* I attended the meeting online.
+* Discussed about possible options to add in our project, in order to meet the client's preferences.
+* Gave some ideas on the programming language we are going to use for our app.
+
+Week 1 
+* Attended the meetings online in Google Meet. 
+* Created a GitHub account and joined the project.
+* I gave the idea for a taxi online service, kind of like Uber .
+* We discussed about our roles.I accepted my role as an Analyst, because i see myself more in this position. Also agreed to help other members of the group. 
+
