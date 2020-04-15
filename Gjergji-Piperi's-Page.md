@@ -8,3 +8,8 @@ Week 2(April 3, 2020)
 * Gave ideas that would make our system more efficient.
 * Suggested that we keep the user interface simple, create consistency and use common UI elements.
 * Wrote the meeting report for week 2 together with Sara Caushaj.
+
+Week 3
+* Attended the online group meeting.
+* Did my research for the best programming software and suggested we use Atom Or Android Studio.
+* I wrote the second part of the specific requirements.
