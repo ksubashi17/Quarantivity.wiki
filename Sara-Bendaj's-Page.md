@@ -1,3 +1,9 @@
+Week 4
+* I did some researches regarding the economic side of the business.
+* I also completed a part of the specific requirements. My work was related on working with non functional requirement.
+* Discussed about the database.
+
+
 Week 3
 * Attended the online meeting with the group.
 * Based on the researches i had done, i gave my opinions why we should use the PHP language. Since we  are more used with it and its libraries, it would be easier for us to us this programming language.
