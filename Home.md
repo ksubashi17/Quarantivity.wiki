@@ -1,6 +1,13 @@
 # **Welcome to the Quarantivity wiki!**
 Quarantivity is created in order to give a solution in the form of a software application in order to solve a business problem. The name itself means being productive and creative in the situation we are in, meaning in quarantine. Here we will write the important parts of each week meetings.
 
+## **Week 4**
+* Done the first part of the sketches.
+* Discussed and completed the first part of Requirement Specification.
+* Did a business summary and determined all characteristics of the users of the system.
+* Worked on the economic side of the business, taxation, tvsh and sales.
+* Decided which framework and database we would use.
+* Discussed about the second part assigned of the Requirement Specification.
 
 # **Week 3**
 * Completed step 4 regarding communicating with the costumer.
