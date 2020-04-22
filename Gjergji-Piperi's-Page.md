@@ -17,5 +17,4 @@ Week 3
 Week 4
 * Gave ideas about the database.
 * Did some research for the interface of our application,
-* Did a part for the specific requirements which was the non-functional requiremnts.
-* 
+* Did a part for the specific requirements which was the non-functional requirements.
