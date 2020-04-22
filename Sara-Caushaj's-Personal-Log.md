@@ -2,6 +2,7 @@
 * Did the sketches with Klajbi.
 * Made the business summary and help determine characteristics of the users of the system together with Klajbi.
 * Klajbi and I wrote Meeting Report 4.
+* Helped decide in the database and framework we will use.
 
 
 ## **Week 3**
