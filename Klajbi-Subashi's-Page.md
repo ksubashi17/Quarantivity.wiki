@@ -1,3 +1,9 @@
+**Week 4(April 16,2020)**
+* Directed the team meeting and divided their tasks for next week.
+* Worked on sketches together with Sara Caushaj.
+* Worked on functional requirements together with Sara and Klaid.
+
+
 **Week 3(April 11,2020)**
 * Directed the team meeting with the group and divided their tasks for the next week.
 * As we had previously talked about the visual appearance of our program , me and Sara Caushaj are dealing with the sketches and graphs of our project.
