@@ -6,7 +6,7 @@ Quarantivity is created in order to give a solution in the form of a software ap
 * Discussed and completed the first part of Requirement Specification.
 * Did a business summary and determined all characteristics of the users of the system.
 * Worked on the economic side of the business, taxation, tvsh and sales.
-* Decided which framework and database we would use.
+* Decided we would use MySQL database.
 * Discussed about the second part assigned of the Requirement Specification.
 
 # **Week 3**
