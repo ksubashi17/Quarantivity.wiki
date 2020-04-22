@@ -1,9 +1,9 @@
-Week 1(March 24,2020) 
+Week 1
 * Participated in the online group meetings.
 * I gave the idea of Online Loan Application & Verification System which can be used by banks and other loan providing companies, to make their process easy and quick.
 * I accepted the role as Repo Master when we discussed in our online meeting which I think I will do a good job.
 
-Week 2(April 3, 2020)
+Week 2
 * Attended the online group meeting.
 * Gave ideas that would make our system more efficient.
 * Suggested that we keep the user interface simple, create consistency and use common UI elements.
@@ -13,3 +13,9 @@ Week 3
 * Attended the online group meeting.
 * Did my research for the best programming software and suggested we use Atom Or Android Studio.
 * I wrote the second part of the specific requirements.
+
+Week 4
+* Gave ideas about the database.
+* Did some research for the interface of our application,
+* Did a part for the specific requirements which was the non-functional requiremnts.
+* 
