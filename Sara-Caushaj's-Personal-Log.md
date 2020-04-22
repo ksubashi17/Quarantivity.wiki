@@ -1,3 +1,9 @@
+## **Week 4**
+* Did the sketches with Klajbi.
+* Made the business summary and help determine characteristics of the users of the system together with Klajbi.
+* Klajbi and I wrote Meeting Report 4.
+
+
 ## **Week 3**
 * Gave facts about the pros of using the PHP language for our software application.
 * Gave ideas about the framework we should use and pointed out the pros and cons. Which one should be easier for us, 
