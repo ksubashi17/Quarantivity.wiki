@@ -1,3 +1,15 @@
+Week 6
+* Made the economic use case scenario.
+* Created the logo of our application software.
+* Updated the Requirement Specification based on the requirements that the professor gave.
+
+
+Week 5
+* Did the nonfunctional part of the Requirement Specifications with Gjergji.
+* Discussed about the logo of our application.
+* Made more researches regarding the economic side.
+
+
 Week 4
 * I did some researches regarding the economic side of the business.
 * I also completed a part of the specific requirements. My work was related on working with non functional requirement.
