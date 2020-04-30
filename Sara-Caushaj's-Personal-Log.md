@@ -1,9 +1,19 @@
+## **Week 6**
+* Updated the sketches with Klajbi.
+* Helped with the admin use case scenario.
+* Wrote the meeting report.
+
+## **Week 5**
+* Helped on the functional part of the Requirement Specifications.
+* Kept working on the second part of the sketches.
+* Wrote the meeting report with Klajbi.
+* Suggested a logo for our software application.
+
 ## **Week 4**
 * Did the sketches with Klajbi.
 * Made the business summary and help determine characteristics of the users of the system together with Klajbi.
 * Klajbi and I wrote Meeting Report 4.
 * Helped decide in the database and framework we will use.
-
 
 ## **Week 3**
 * Gave facts about the pros of using the PHP language for our software application.
