@@ -1,6 +1,20 @@
 # **Welcome to the Quarantivity wiki!**
 Quarantivity is created in order to give a solution in the form of a software application in order to solve a business problem. The name itself means being productive and creative in the situation we are in, meaning in quarantine. Here we will write the important parts of each week meetings.
 
+## **Week 6**
+* Updated the second part of the Requirement Functions.
+* Updated the sketches.
+* Created a logo for our software system.
+* Uploaded the use case scenarios part in the Requirement Functions.
+
+
+## **Week 5**
+* Finished the non functional part of the Requirement Functions.
+* Finished the functional part of the Requirement Functions.
+* Continue working on the second part of sketches.
+* Discussed about creating a logo for our application software.
+* Discussed about the use case scenarios.
+ 
 ## **Week 4**
 * Done the first part of the sketches.
 * Discussed and completed the first part of Requirement Specification.
