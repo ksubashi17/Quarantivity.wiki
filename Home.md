@@ -6,6 +6,7 @@ Quarantivity is created in order to give a solution in the form of a software ap
 * Updated the sketches.
 * Created a logo for our software system.
 * Uploaded the use case scenarios part in the Requirement Specifications.
+* Divided the tasks to work on use case extended.
 
 
 ## **Week 5**
