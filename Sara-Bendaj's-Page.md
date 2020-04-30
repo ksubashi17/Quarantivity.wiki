@@ -1,7 +1,7 @@
 Week 6
 * Made the economic use case scenario.
 * Created the logo of our application software.
-* Updated the Requirement Specification based on the requirements that the professor gave.
+* Updated the Requirement Specification based on what the professor gave.
 
 
 Week 5
