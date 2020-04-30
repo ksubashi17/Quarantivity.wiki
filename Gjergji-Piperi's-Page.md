@@ -18,3 +18,14 @@ Week 4
 * Gave ideas about the database.
 * Did some research for the interface of our application,
 * Did a part for the specific requirements which was the non-functional requirements.
+
+Week 5
+* Did the nonfunctional part of requirement specification with Sara Bendaj
+* Did research for a logo idea online
+* Worked on user scenarios about manager part
+
+Week 6
+* Finished the manager user scenario
+* Did more research about the front end development 
+
+
