@@ -1,8 +1,14 @@
-**Week 5**
+**Week 6 (April 29,2020)**
+* Directed our team meeting and divided the groups.
+* Updated the sketches with Sara.
+* Finished the functional part and use scenario about admin part.
+
+
+**Week 5 (April 22,2020)**
 * Directed our team meeting and divided their tasks for next week.
 * Wrote the meeting report with Sara Caushaj.
 * Worked with use scenarios about admin user part.
-*
+
 
 
 **Week 4(April 16,2020)**
