@@ -1,3 +1,8 @@
+## **Week 7**
+* Made the final sketch of the Admin.
+* Finished the diagram for Admin and Agent using draw.io. 
+* Wrote the meeting report.
+
 ## **Week 6**
 * Updated the sketches with Klajbi.
 * Helped with the admin use case scenario.
