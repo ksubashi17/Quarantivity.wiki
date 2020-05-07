@@ -28,4 +28,8 @@ Week 6
 * Finished the manager user scenario
 * Did more research about the front end development 
 
+Week 7
+* I did the diagrams for the manager
+* I did the sketches for the manager
+* I worked on user extended for the manager
 
