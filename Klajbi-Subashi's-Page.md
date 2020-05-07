@@ -1,5 +1,12 @@
+**Week 7**
+* Directed the team meeting for this week.
+* Assigned a task for everyone which was to continue working with their own assigned user.
+* Updated the requirement specifications by adding the use case extended for admin.
+* Helped with diagrams of admin.
+* Kept working with sketches together with Sara. 
+
 **Week 6 (April 29,2020)**
-* Directed our team meeting and divided the groups.
+* Directed our team meeting and assigned a task for each member of the group.
 * Updated the sketches with Sara.
 * Finished the functional part and use scenario about admin part.
 
