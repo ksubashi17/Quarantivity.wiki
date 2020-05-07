@@ -30,4 +30,8 @@ Sixth week - 29/4/2020
 
 * Finished my part with user scenarios about the agents part.
 * Worked with the agent diagram with draw.io
+
+Seventh week - 5/4/2020
+* I worked on user extended for the agent.
+* Helped Sara Caushaj with finishing the agent diagram. 
  
