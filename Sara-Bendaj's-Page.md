@@ -1,3 +1,8 @@
+Week 7
+* Made the final sketch of the Economist.
+* I did the diagrams for the economist. 
+* Updated the Requirement Specification adding User Cases Extended for the economist.
+
 Week 6
 * Made the economic use case scenario.
 * Created the logo of our application software.
