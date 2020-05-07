@@ -14,6 +14,20 @@ Third week - 11/4/2020
 
 * Participated in the online group meetings.
 * Talked to the client with Sara Caushaj about the design of the application. 
-* Gave my opinion in not choosing on working with platforms that use java when we have php, because my research on the subject concluded that php its much faster to develop and tends to have fewer issues when using shared hosting.  
+* Gave my opinion in not choosing on working with platforms that use java when we have php, because my research on the subject concluded that php its much faster to develop and tends to have fewer issues when using shared hosting. 
 
+Fourth week - 16/4/2020
+
+* I did some research for the interface of the program.
+* I completed my part of the specific requirements which were functional requirements.
+
+Fifth week - 22/4/2020
+
+* Worked on user scenarios about agent part.
+* Did some research about the economic side.
+
+Sixth week - 29/4/2020
+
+* Finished my part with user scenarios about the agents part.
+* Worked with the agent diagram with draw.io
  
