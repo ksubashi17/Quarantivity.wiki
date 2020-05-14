@@ -1,6 +1,13 @@
 # **Welcome to the Quarantivity wiki!**
 Quarantivity is created in order to give a solution in the form of a software application in order to solve a business problem. The name itself means being productive and creative in the situation we are in, meaning in quarantine. Here we will write the important parts of each week meetings.
 
+## **Week 8**
+* Finished use case diagrams and use case extended.
+* Finished Activity diagrams.
+* Made progress in sequence diagrams.
+* Made researches regarding UML diagrams.
+* Helped each other out while working with the diagrams.
+
 ## **Week 7**
 * Finished final sketches.
 * Uploaded use case scenarios in the new folder Diagram.
