@@ -14,30 +14,28 @@
 * Created the logo of our application software.
 * Updated the Requirement Specification based on what the professor gave.
 
-
-**## # Week 5**
+## **Week 5**
 * Did the nonfunctional part of the Requirement Specifications with Gjergji.
 * Discussed about the logo of our application.
 * Made more researches regarding the economic side.
 
 
-**## Week 4**
+## **Week 4**
 * I did some researches regarding the economic side of the business.
 * I also completed a part of the specific requirements. My work was related on working with non functional requirement.
 * Discussed about the database.
 
-
-**## Week 3**
+## **Week 3**
 * Attended the online meeting with the group.
 * Based on the researches i had done, i gave my opinions why we should use the PHP language. Since we  are more used with it and its libraries, it would be easier for us to us this programming language.
 *  I wrote the first part of the specific requirements.
 
-**## Week 2** 
+## **Week 2**
 * I attended the meeting online.
 * Discussed about possible options to add in our project, in order to meet the client's preferences.
 * Gave some ideas on the programming language we are going to use for our app.
 
-**## Week 1 **
+## **Week 1**
 * Attended the meetings online in Google Meet. 
 * Created a GitHub account and joined the project.
 * I gave the idea for a taxi online service, kind of like Uber .
