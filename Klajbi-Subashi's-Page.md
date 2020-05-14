@@ -1,3 +1,8 @@
+**Week 8**
+* Directed the team meeting for this week.
+* Worked on activity diagrams for admin part.
+* Assigned a task for everyone to accomplish what we have to do.
+
 **Week 7**
 * Directed the team meeting for this week.
 * Assigned a task for everyone which was to continue working with their own assigned user.
