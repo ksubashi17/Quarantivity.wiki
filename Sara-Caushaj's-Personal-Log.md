@@ -1,3 +1,9 @@
+## **Week 8**
+* Wrote the meeting report.
+* Did the use case diagrams of admin and agent based on our professor advice.
+* Worked on Sequence Diagrams and uploaded them.
+
+
 ## **Week 7**
 * Made the final sketch of the Admin.
 * Finished the diagram for Admin and Agent using draw.io. 
