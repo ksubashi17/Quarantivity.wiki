@@ -1,7 +1,7 @@
 ## **Week 9**
 * I finished the first draft of data flow diagrams.
 * Helped my team with anything i could.
-* Started dealing with the other diagrams left. 
+* Started dealing with the diagrams left. 
 
 
 ## **Week 8**
