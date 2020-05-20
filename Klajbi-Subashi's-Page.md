@@ -1,3 +1,9 @@
+**Week 9**
+* Directed the team meeting.
+* Finished the state diagrams for each user of our system.
+* Assigned new tasks for each member.
+
+
 **Week 8**
 * Directed the team meeting for this week.
 * Worked on activity diagrams for admin part.
