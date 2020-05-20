@@ -1,3 +1,10 @@
+## **Week 9**
+* Finished the first draft of Sequence diagrams.
+* Wrote the meeting report.
+* Finished the first draft of ER diagrams.
+* Helped the team with anything I could.
+
+
 ## **Week 8**
 * Wrote the meeting report.
 * Did the use case diagrams of admin and agent based on our professor advice.
