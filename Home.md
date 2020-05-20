@@ -3,7 +3,7 @@ Quarantivity is created in order to give a solution in the form of a software ap
 
 ## **Week 9 **
 * Finished the first draft of State diagrams.
-* Finished the first draft of State diagrams.
+* Finished the first draft of Collaboration diagrams.
 * Finished the first draft of Sequence diagrams.
 * Finished the first draft of Data Flow diagrams.
 * Finished the first draft of ER diagrams.
