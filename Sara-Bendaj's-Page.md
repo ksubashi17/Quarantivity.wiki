@@ -1,3 +1,9 @@
+## **Week 9**
+* I finished the first draft of data flow diagrams.
+* Helped my team with anything i could.
+* Started dealing with the other diagrams left. 
+
+
 ## **Week 8**
 * Did the activity diagrams for economist.
 * Updated use case diagram for the economist.
