@@ -33,3 +33,13 @@ Week 7
 * I did the sketches for the manager
 * I worked on user extended for the manager
 
+Week 8
+* Did the activity diagrams for manager
+* Updated the use case diagram for manager
+* Updated the state diagram for manager
+
+week 9
+* Finished the collaboration diagrams for each user of our system
+* Helped the team with anything I could
+
+
