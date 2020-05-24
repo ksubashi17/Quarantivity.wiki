@@ -35,3 +35,10 @@ Seventh week - 5/5/2020
 * I worked on user extended for the agent.
 * Helped Sara Caushaj with finishing the agent diagram. 
  
+Eight week - 12/5/2020
+* I finished user extended for agent. 
+* Worked on activity diagrams for agent.
+
+Ninth week - 19/5/2020
+* Helped in finishing the first draft of ER diagrams.
+* Updated activity diagram.
