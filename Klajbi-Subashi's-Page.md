@@ -1,3 +1,10 @@
+**Week 10**
+* Directed the team meeting.
+* Finished component diagrams.
+* Finished deployment diagrams.
+* Helped in working with class diagrams.
+
+
 **Week 9**
 * Directed the team meeting.
 * Finished the state diagrams for each user of our system.
