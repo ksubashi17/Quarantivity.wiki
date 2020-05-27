@@ -1,3 +1,8 @@
+## **Week 10**
+* Finished the Data Flow Diagrams.
+* Helped Sara with Class Diagrams.
+* Helped the other members of the team with anything i could.
+
 ## **Week 9**
 * I finished the first draft of data flow diagrams.
 * Helped my team with anything i could.
