@@ -1,3 +1,7 @@
+## **Week 10**
+* Finished the Class diagram.
+* Wrote the meeting report.
+
 ## **Week 9**
 * Finished the first draft of Sequence diagrams.
 * Wrote the meeting report.
