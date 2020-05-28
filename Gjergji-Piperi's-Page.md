@@ -38,9 +38,13 @@ Week 8
 * Updated the use case diagram for manager
 
 
-week 9
+Week 9
 * Finished the collaboration diagrams for each user of our system
 * Helped the team with anything I could
 * Updated the activity diagram
 
+
+Week 10 
+* Finished the object diagram
+* Helped the other members of the group with anything i could
 
