@@ -42,3 +42,5 @@ Eight week - 12/5/2020
 Ninth week - 19/5/2020
 * Helped in finishing the first draft of ER diagrams.
 * Updated activity diagram.
+Tenth week - 26/5/2020
+* Helped in finishing Deployment diagrams.
