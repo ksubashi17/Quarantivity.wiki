@@ -1,6 +1,18 @@
 # **Welcome to the Quarantivity wiki!**
 Quarantivity is created in order to give a solution in the form of a software application in order to solve a business problem. The name itself means being productive and creative in the situation we are in, meaning in quarantine. Here we will write the important parts of each week meetings.
 
+# **Week 12**
+* Made changes on Class Diagrams.
+* Made final changes on Component Diagrams.
+* Made final changes on Object Diagrams.
+* Discussed for the finalization of database.
+
+
+# **Week 11**
+* Made necessary changes on the last diagrams.
+* Discussed about the submission of meeting report.
+* Made final updates for the requirement specification part
+
 ## **Week 10**
 * Finished the drafts of Class Diagrams.
 * Finished the drafts of Data Flow Diagrams.
