@@ -1,6 +1,11 @@
 # **Welcome to the Quarantivity wiki!**
 Quarantivity is created in order to give a solution in the form of a software application in order to solve a business problem. The name itself means being productive and creative in the situation we are in, meaning in quarantine. Here we will write the important parts of each week meetings.
 
+## **Week 13**
+* Worked on finishing the code.
+* Finalized the database.
+* Everyone reviewed the diagrams they were working on. 
+
 # **Week 12**
 * Made changes on Class Diagrams.
 * Made final changes on Component Diagrams.
