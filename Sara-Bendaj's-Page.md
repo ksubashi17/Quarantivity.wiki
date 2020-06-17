@@ -1,3 +1,8 @@
+## **Week 11**
+* Worked on the final document of the midterm submission.
+* Reviewed the diagram i was working for.
+
+
 ## **Week 10**
 * Finished the Data Flow Diagrams.
 * Helped Sara with Class Diagrams.
